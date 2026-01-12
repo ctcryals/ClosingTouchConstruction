@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Closing Touch Construction | Handyman Services</title>
+  <meta name="description" content="Closing Touch Construction provides reliable handyman and home improvement services. Quality work. Honest pricing. Professional finish." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Hero -->
+  <section class="bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Closing Touch Construction</h1>
+      <p class="text-xl mb-6">Professional Handyman & Home Improvement Services</p>
+      <p class="mb-8 text-gray-300">From small repairs to full installs — done right the first time.</p>
+      <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-xl text-lg font-semibold shadow">Request a Quote</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Services</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-semibold mb-2">General Repairs</h3>
+        <p>Drywall repair, trim, doors, hardware installs, and everyday fixes.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-semibold mb-2">Home Improvements</h3>
+        <p>Accent walls, shelving, flooring, tile, and light remodeling.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-semibold mb-2">Installations</h3>
+        <p>TV mounting, fixtures, vanities, faucets, appliances, and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold text-center mb-10">Why Choose Closing Touch</h2>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-white p-5 rounded-2xl shadow">Reliable & On Time</div>
+        <div class="bg-white p-5 rounded-2xl shadow">Quality Craftsmanship</div>
+        <div class="bg-white p-5 rounded-2xl shadow">Clear Communication</div>
+        <div class="bg-white p-5 rounded-2xl shadow">Fair Pricing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-6">Get a Free Estimate</h2>
+    <p class="text-center mb-10">Call, text, or email to schedule your project.</p>
+
+    <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl shadow">
+      <p class="mb-3"><strong>Phone:</strong> (XXX) XXX-XXXX</p>
+      <p class="mb-3"><strong>Email:</strong> your@email.com</p>
+      <p class="mb-3"><strong>Service Area:</strong> Your City & Surrounding Areas</p>
+      <p class="text-sm text-gray-500 mt-6">Licensed & insured where required.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 text-center py-6">
+    <p>© <span id="year"></span> Closing Touch Construction. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
